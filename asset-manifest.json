@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Sportsee/static/css/main.33c1fb0b.css",
-    "main.js": "/Sportsee/static/js/main.37e5e52f.js",
+    "main.js": "/Sportsee/static/js/main.eccf7752.js",
     "static/media/logo.svg": "/Sportsee/static/media/logo.91308fbcbce811907c09885e1241b59f.svg",
     "static/media/swimming.svg": "/Sportsee/static/media/swimming.b18477460c84b3f5bed718ed271ab224.svg",
     "static/media/bicycle.svg": "/Sportsee/static/media/bicycle.bafe49e6fda11005d281bbac39f6d976.svg",
@@ -13,10 +13,10 @@
     "index.html": "/Sportsee/index.html",
     "static/media/strenght.svg": "/Sportsee/static/media/strenght.4fd7249abf4f773b92a2fa8722361dd7.svg",
     "main.33c1fb0b.css.map": "/Sportsee/static/css/main.33c1fb0b.css.map",
-    "main.37e5e52f.js.map": "/Sportsee/static/js/main.37e5e52f.js.map"
+    "main.eccf7752.js.map": "/Sportsee/static/js/main.eccf7752.js.map"
   },
   "entrypoints": [
     "static/css/main.33c1fb0b.css",
-    "static/js/main.37e5e52f.js"
+    "static/js/main.eccf7752.js"
   ]
 }
